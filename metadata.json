@@ -1,0 +1,6 @@
+{
+  "name": "Forgive Me, Minahil 🎀",
+  "description": "An interactive Hello Kitty themed apology for Minahil with cute animations and heartfelt rejection stages leading to acceptance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
